@@ -1,2 +1,6 @@
 # Bitácora 6
-En la sesión del día miércoles 27 se septiembre, se introdujo el concepto de autonomía y los niveles que existen de este. El desafío semanal trata de desarrollar un sistema de autonomía paralela de nivel 3, es decir 
+En la sesión del día miércoles 27 se septiembre, se introdujo el concepto de autonomía y los niveles que existen de este. El desafío semanal trata de desarrollar un sistema de autonomía paralela de nivel 3, es decir que sea capaz, sin necesidad de vigilar en todo momento, de reaccionar a estímulos externos por su cuenta, en específico debe poder detectar a un ciudadano de duckietown y frenar en caso de que se encuentre muy cercano para evitar trágicos accidentes.
+
+Para comenzar, gracias a lo presentado en la sesión se pudo conocer qué nodos trabajar y cómo acceder a ellos, ya con ello se tuvo que crear un nuevo nodo nombrado controller que utilice funciones de otros nodos como el detector de patos, la distancia a un pato y el control de velocidad de ruedas. Para el código se indica que cuando el pato se encuentre a cierta distancia, la velocidad de las ruedas sea 0. 
+
+Para probar las distancias, se tomo a un pato que voluntariamente se ofreció para ser un aporte a la seguridad vial, con el se testean distancias que permitan detectar bien al pato. Finalmente se escogió que fueran 14

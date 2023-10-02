@@ -1,2 +1,2 @@
 # Bitácora 6
-En la sesión del día miércoles 27 se septiembre 
+En la sesión del día miércoles 27 se septiembre, se introdujo el concepto de autonomía y los niveles que existen de este. El desafío semanal trata de desarrollar un sistema de autonomía paralela de nivel 3, es decir 

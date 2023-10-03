@@ -8,13 +8,15 @@ Para probar las distancias, se tomo a un pato que voluntariamente se ofreció pa
 Lo más complejo del desafío fue encontrar una distancia adecuada y que se detecte bien al pato, ya que al estar en movimiento el auto fue más complejo el enfoque, además a veces se corta la imagen por lo márgenes de la cámara y la luz al no ser constante varía el color que ve el sistema. Esto se solucionó dejando al pato en una superficie que tuviera una iluminación sin variación (más el centro del laboratorio, lejos de las ventanas y en el segundo bloque) y que la distancia no sea tan pequeña. 
 
 Ya terminado el desafío, se nos planteó que ahora sea capaz de seguir al ciudadano y centrarlo en la imagen, por lo cual ya no bastaba con el eje z, si no que se añadió el eje x en las variables para que varíe su velocidad angular, así centra la imagen. Para el código, se modificó el anterior y se añadió además que si el pato se encuentra en el primer  o tercer tercio de la pantalla, tenga velocidad angular para girar.
-`ruby
+```ruby
 if self.distance > 21:
-                                speed = -0.5
-                        elif self.distance < 16:
-                                reverse_speed = 0.5
-                        else:
-                                if self.x < 320/3:
-                                        lx = 1
-                                elif self.x > 2*320/3:
-                                        lx = -1` 
+   speed = -0.5
+elif self.distance < 16:
+   reverse_speed = 0.5
+else:
+   if self.x < 320/3:
+          lx = 1
+   elif self.x > 2*320/3:
+          lx = -1
+``` 
+Ya terminado los desafíos plateados, puedo decir que se aprendí a cómo desarrollar un código que de autonomía para funciones básicas en espacios controlados a un robot, en este caso el auto. Comprendí ideas introductorias sobre la autonomía en vehículos y que se requiere de sistemas complejos para que realice cosas avanzadas, ya que en el mundo real hay muchos estímulos externos y se dependen de varias variables a considerar.
